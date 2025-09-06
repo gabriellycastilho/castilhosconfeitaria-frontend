@@ -1,0 +1,14 @@
+/* estilos para o título da seção produtos principais */
+#produtos-principais {
+  background-color: #FFF5F2;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.produtos-principais-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.03em;
+}

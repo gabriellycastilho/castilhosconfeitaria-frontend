@@ -1,0 +1,97 @@
+.fale-conosco-container {
+  background-color: #FFF5F2;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #6D2C09;
+}
+
+.fale-conosco-title {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: #6D2C09;
+}
+
+.fale-conosco-text {
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  color: #000;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fale-conosco-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+.fale-conosco-form input,
+.fale-conosco-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid #FFA5B4;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.fale-conosco-form input:focus,
+.fale-conosco-form textarea:focus {
+  border-color: #6D2C09;
+}
+
+.fale-conosco-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.fale-conosco-form button {
+  background-color: #FFA5B4;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fale-conosco-form button:hover {
+  background-color: #6D2C09;
+}
+
+@media (max-width: 768px) {
+  .fale-conosco-title {
+    font-size: 1.8rem;
+  }
+
+  .fale-conosco-text {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  .fale-conosco-form input,
+  .fale-conosco-form textarea {
+    font-size: 0.95rem;
+  }
+
+  .fale-conosco-form button {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .fale-conosco-title {
+    font-size: 1.6rem;
+  }
+
+  .fale-conosco-text {
+    font-size: 0.95rem;
+  }
+}

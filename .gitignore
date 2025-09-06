@@ -1,0 +1,38 @@
+# ========================
+# DEPENDÊNCIAS
+# ========================
+node_modules/
+
+# ========================
+# AMBIENTE
+# ========================
+.env
+.env.local
+.env.*.local
+
+# ========================
+# BUILD / COMPILADOS
+# ========================
+build/
+
+# ========================
+# LOGS
+# ========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# TESTES
+# ========================
+coverage/
+
+# ========================
+# SISTEMA / EDITORES
+# ========================
+.DS_Store
+*.swp
+*.tmp

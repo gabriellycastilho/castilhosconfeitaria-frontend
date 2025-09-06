@@ -1,0 +1,25 @@
+.filtro-status-container {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filtro-status-label {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.filtro-status-select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #fff;
+  transition: border-color 0.3s;
+}
+
+.filtro-status-select:focus {
+  border-color: #ff69b4; 
+}

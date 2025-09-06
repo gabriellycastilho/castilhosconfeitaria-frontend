@@ -1,0 +1,148 @@
+.entregas-page-container {
+  background-color: #FFF5F2;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #6D2C09;
+}
+
+.entregas-page-title {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: #6D2C09;
+}
+
+.entregas-page-text {
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  color: #000;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.entregas-page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.entregas-page-card {
+  background: transparent;
+  border-top: 4px solid #FFA5B4;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.entregas-page-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  background: rgba(255, 165, 180, 0.05); 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.entregas-page-img {
+  width: 100px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.entregas-page-card:hover .entregas-page-img {
+  transform: scale(1.08);
+}
+
+.entregas-page-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #6D2C09;
+  font-weight: 600;
+}
+
+.entregas-page-card p {
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+.entregas-page-link {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #FFA5B4;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.entregas-page-link::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #FFA5B4;
+  transition: width 0.3s ease;
+  margin-top: 2px;
+}
+
+.entregas-page-link:hover {
+  color: #6D2C09;
+}
+
+.entregas-page-link:hover::after {
+  background: #6D2C09;
+  width: 60%;
+  margin: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .entregas-page-title {
+    font-size: 1.8rem;
+  }
+
+  .entregas-page-text {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  .entregas-page-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .entregas-page-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .entregas-page-card p {
+    font-size: 0.95rem;
+  }
+
+  .entregas-page-img {
+    width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .entregas-page-title {
+    font-size: 1.6rem;
+  }
+
+  .entregas-page-text {
+    font-size: 0.95rem;
+  }
+
+  .entregas-page-grid {
+    gap: 1.5rem;
+  }
+
+  .entregas-page-card {
+    padding: 1.2rem 1rem;
+  }
+
+  .entregas-page-img {
+    width: 70px;
+  }
+}
+

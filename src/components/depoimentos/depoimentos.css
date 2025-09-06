@@ -1,0 +1,190 @@
+.depoimentos-container {
+  background-color: #fff5f2;
+  padding: 3rem;
+  color: #5d4037;
+}
+
+.depoimentos-container h2 {
+  font-size: 1.9rem;
+  letter-spacing: 0.1rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.depoimento-card {
+  background-color: #ffa5b4;
+  color: #6d2c09;
+  padding: 1.25rem;
+  border-radius: 0.625rem;
+  text-align: center;
+  min-height: 8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 31.25rem;
+  margin: 0 auto 0.5rem auto;
+}
+
+.swiper-slide {
+  width: 100% !important;
+}
+
+.swiper-wrapper {
+  align-items: center;
+}
+
+.depoimento-card p {
+  margin: 0.5rem 0;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: #6d2c09;
+  text-align: center;
+}
+
+.depoimentos-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 37.5rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.depoimentos-form input,
+.depoimentos-form textarea {
+  padding: 0.8rem;
+  border-radius: 0.3125rem;
+  border: 0.0625rem solid #6d2c09;
+  background-color: #fff5f2;
+  color: #5d4037;
+  font-size: 1rem;
+}
+
+.depoimentos-form button {
+  padding: 0.8rem;
+  border: none;
+  background-color: #ffa5b4;
+  color: #6d2c09;
+  font-weight: bold;
+  border-radius: 0.3125rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.depoimentos-form button:hover {
+  background-color: #6d2c09;
+  color: #ffa5b4;
+}
+
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 0.8rem;
+  border-radius: 0.3125rem;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* Estrelas */
+.rating-stars {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.star {
+  transition: color 0.2s ease-in-out;
+}
+
+.color-1 {
+  color: red;
+}
+.color-2 {
+  color: orange;
+}
+.color-3 {
+  color: gold;
+}
+.color-4 {
+  color: #7fff00;
+}
+.color-5 {
+  color: green;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .depoimentos-container {
+    padding: 2rem;
+  }
+
+  .depoimentos-container h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .depoimento-card {
+    max-width: 100%;
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+    min-height: 7rem;
+    padding: 1rem;
+  }
+
+  .form-title {
+    font-size: 1.3rem;
+  }
+
+  .rating-stars {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .depoimentos-container {
+    padding: 1.5rem;
+  }
+
+  .depoimentos-container h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .depoimento-card {
+    padding: 0.9375rem;
+    min-height: 6.5rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .depoimento-card p {
+    font-size: 0.9rem;
+  }
+
+  .form-title {
+    font-size: 1.1rem;
+  }
+
+  .depoimentos-form input,
+  .depoimentos-form textarea {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  .depoimentos-form button {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  .rating-stars {
+    font-size: 1.2rem;
+  }
+}
